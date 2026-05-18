@@ -1,6 +1,8 @@
 $primary: #254E70;
 
-@import "../node_modules/bootstrap/scss/bootstrap.scss";
+@import "./scss/bootstrap";
+@import "./scss/screen-loader";
+
 
 #root{
     display: flex;
