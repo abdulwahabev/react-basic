@@ -5,10 +5,7 @@ import { useAuth } from '../../context/AuthContext';
 
 const Navbar = () => {
 
-    const {
-        isAuth,
-        handleLogout
-    } = useAuth();
+    const { isAuth, handleLogout } = useAuth();
 
     return (
 
@@ -17,55 +14,35 @@ const Navbar = () => {
             <div className="container">
 
                 {/* LOGO */}
-                <Link
-                    className="navbar-brand fw-bold"
-                    to="/"
-                >
+                <Link className="navbar-brand fw-bold" to="/">
                     MyApp
                 </Link>
 
                 {/* TOGGLE */}
-                <button
-                    className="navbar-toggler"
-                    type="button"
-                    data-bs-toggle="collapse"
-                    data-bs-target="#navbarSupportedContent"
-                >
+                <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
                     <span className="navbar-toggler-icon"></span>
                 </button>
 
                 {/* MENU */}
-                <div
-                    className="collapse navbar-collapse"
-                    id="navbarSupportedContent"
-                >
+                <div className="collapse navbar-collapse" id="navbarSupportedContent">
 
                     {/* LEFT LINKS */}
                     <ul className="navbar-nav me-auto mb-2 mb-lg-0">
 
                         <li className="nav-item">
-                            <Link
-                                className="nav-link active"
-                                to="/"
-                            >
+                            <Link className="nav-link active" to="/">
                                 Home
                             </Link>
                         </li>
 
                         <li className="nav-item">
-                            <Link
-                                className="nav-link active"
-                                to="/about"
-                            >
+                            <Link className="nav-link active" to="/about">
                                 About
                             </Link>
                         </li>
 
                         <li className="nav-item">
-                            <Link
-                                className="nav-link active"
-                                to="/contact"
-                            >
+                            <Link className="nav-link active" to="/contact">
                                 Contact
                             </Link>
                         </li>
@@ -81,23 +58,13 @@ const Navbar = () => {
 
                                 <Link to="/dashboard">
 
-                                    <Button
-                                        style={{
-                                            backgroundColor: "#198754",
-                                            borderColor: "#198754",
-                                            color: "#fff",
-                                            fontWeight: "600"
-                                        }}
-                                    >
+                                    <Button style={{ backgroundColor: "#198754", borderColor: "#198754", color: "#fff", fontWeight: "600" }}>
                                         Dashboard
                                     </Button>
 
                                 </Link>
 
-                                <Button
-                                    danger
-                                    onClick={handleLogout}
-                                >
+                                <Button danger onClick={handleLogout}>
                                     Logout
                                 </Button>
 
